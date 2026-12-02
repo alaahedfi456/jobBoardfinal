@@ -5,10 +5,10 @@ import org.springframework.web.bind.annotation.RestController;
 import org.springframework.beans.factory.annotation.Value;
 
 @RestController
-@RequestMapping("/candidature")
+@RequestMapping({"/candidature", "/mic3/candidature"})
 public class CandidatureRestApi {
 
-    @Value("${server.port}")
+    @Value("${server.port:8085}")
     private String instancePort;
 
     @GetMapping ("/hello")
